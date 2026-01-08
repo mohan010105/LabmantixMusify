@@ -30,6 +30,7 @@ import Payment from "../Pages/Payment";
 import PaymentDashboard from "../Admin/PaymentPages/PaymentDashboard";
 import PremiumRoute from "../components/PremiumRoute";
 import PlaylistDetails from "../Pages/PlaylistDetails";
+import NotFound from "../Pages/NotFound";
 // import { Podcast } from "lucide-react";
 
 export let MyMap = createBrowserRouter([
@@ -48,6 +49,7 @@ export let MyMap = createBrowserRouter([
     {
         path: "/",
         element: <AppLayout />,
+        errorElement: <NotFound />,
         children: [
             {
                 path: "home",
